@@ -36,7 +36,7 @@ export function LandingScreen() {
       <div className="relative mt-14 flex flex-wrap justify-center gap-7 font-mono text-[13px] text-[#5b6272]">
         <span>Docker</span>
         <span>&middot;</span>
-        <span>GitHub Actions</span>
+        <span>CI/CD</span>
         <span>&middot;</span>
         <span>Terraform</span>
       </div>

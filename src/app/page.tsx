@@ -11,7 +11,7 @@ import { WizardShell } from "@/components/screens/wizard/wizard-shell";
 const APP_GEN_MESSAGES = [
   "Writing Dockerfile...",
   "Setting up the base image...",
-  "Configuring GitHub Actions workflow...",
+  "Configuring the CI pipeline...",
   "Wiring environment variables...",
   "Bundling README...",
   "Zipping it all up...",

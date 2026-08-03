@@ -36,7 +36,7 @@ export function InfraStep() {
           <div>
             <div className="flex items-center gap-2 font-bold text-base mb-1">
               <Container className="h-4 w-4 text-primary" />
-              Docker setup
+              Docker
             </div>
             <div className="text-muted-foreground text-sm">
               A production Dockerfile plus a .dockerignore tuned to your stack.
@@ -50,7 +50,7 @@ export function InfraStep() {
           <div>
             <div className="flex items-center gap-2 font-bold text-base mb-1">
               <Workflow className="h-4 w-4 text-primary" />
-              GitHub Actions CI/CD
+              CI Pipeline
             </div>
             <div className="text-muted-foreground text-sm">
               A workflow that builds, tests, and optionally deploys on every push.

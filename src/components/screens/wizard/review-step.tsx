@@ -39,8 +39,8 @@ export function ReviewStep() {
       title: "What to generate",
       editTarget: "infra",
       rows: [
-        { label: "Docker setup", value: infra.docker ? "Yes" : "No" },
-        { label: "CI/CD", value: infra.gh ? "Yes" : "No" },
+        { label: "Docker", value: infra.docker ? "Yes" : "No" },
+        { label: "CI Pipeline", value: infra.gh ? "Yes" : "No" },
       ],
     });
 
