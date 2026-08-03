@@ -70,6 +70,7 @@ const initialDockerForm: DockerFormState = {
 };
 
 const initialGhForm: GhFormState = {
+  ciProvider: "github-actions",
   buildPush: true,
   sshDeploy: false,
   deployPath: "/opt/my-api",

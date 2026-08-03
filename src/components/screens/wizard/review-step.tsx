@@ -40,7 +40,7 @@ export function ReviewStep() {
       editTarget: "infra",
       rows: [
         { label: "Docker setup", value: infra.docker ? "Yes" : "No" },
-        { label: "GitHub Actions CI/CD", value: infra.gh ? "Yes" : "No" },
+        { label: "CI/CD", value: infra.gh ? "Yes" : "No" },
       ],
     });
 
@@ -75,10 +75,18 @@ export function ReviewStep() {
     }
 
     if (infra.gh) {
-      const ghRows = [
+      const ghRows = [];
+      if (!infra.docker) {
+        ghRows.push({ label: "Project name", value: dockerForm.projectName });
+      }
+      ghRows.push(
+        {
+          label: "CI provider",
+          value: ghForm.ciProvider === "circleci" ? "CircleCI" : "GitHub Actions",
+        },
         { label: "Build & push image", value: ghForm.buildPush ? "Yes" : "No" },
         { label: "SSH deploy", value: ghForm.sshDeploy ? "Yes" : "No" },
-      ];
+      );
       if (showSshExtra)
         ghRows.push(
           { label: "Deploy path", value: ghForm.deployPath },

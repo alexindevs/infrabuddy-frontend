@@ -32,7 +32,10 @@ export interface DockerFormState {
   distroless: boolean;
 }
 
+export type CiProvider = "github-actions" | "circleci";
+
 export interface GhFormState {
+  ciProvider: CiProvider;
   buildPush: boolean;
   sshDeploy: boolean;
   deployPath: string;

@@ -75,6 +75,7 @@ function buildGhActionsAnswers(
     project_name: projectName,
     is_dockerized: ghForm.buildPush,
     deploy_ssh: ghForm.sshDeploy,
+    ci_provider: ghForm.ciProvider,
   };
 
   const compiled = stack === "go" || stack === "rust" || stack === "java";
