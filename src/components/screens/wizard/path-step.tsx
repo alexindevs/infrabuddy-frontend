@@ -16,7 +16,7 @@ export function PathStep() {
   return (
     <div>
       <h2 className="text-[clamp(24px,3.4vw,32px)] font-extrabold mb-2">
-        What are we building today?
+        What are we doing today?
       </h2>
       <p className="text-muted-foreground mb-9">
         Pick a track. You can always come back and run the other one later.

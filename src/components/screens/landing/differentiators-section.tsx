@@ -7,17 +7,17 @@ const ITEMS = [
   {
     icon: GitBranch,
     title: "Two CI providers, one wizard",
-    body: "GitHub Actions or CircleCI. Same questions, correct config either way, down to base64-encoded deploy keys.",
+    body: "GitHub Actions or CircleCI. Same questions, correct config either way.",
   },
   {
     icon: Terminal,
     title: "Real deploys for compiled languages",
-    body: "Go, Rust, and Java don't get a hacky pm2 wrapper. They get a generated systemd unit that self-installs on first deploy.",
+    body: "Go, Rust, and Java get a generated systemd unit that self-installs on first deploy.",
   },
   {
     icon: Cloud,
     title: "Actual AWS infrastructure",
-    body: "EC2 behind an ALB with an autoscaling group, ECS Fargate, or EKS with IRSA, generated as real Terraform, not a YAML stub.",
+    body: "EC2 behind an ALB with an autoscaling group, ECS Fargate, or EKS with IRSA.",
   },
   {
     icon: Unlock,
